@@ -11,7 +11,7 @@
 ](https://sahilcodelab.vercel.app)
 [
 
-![Stars](https://img.shields.io/github/stars/SahilCodeLab/YOUR_REPO?style=for-the-badge&color=0891b2&labelColor=09090b)
+![Stars](https://img.shields.io/github/stars/SahilCodeLab/Sahilcodelab?style=for-the-badge&color=0891b2&labelColor=09090b)
 
 ](https://github.com/SahilCodeLab/YOUR_REPO/stargazers)
 
